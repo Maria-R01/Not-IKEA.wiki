@@ -1,6 +1,6 @@
 # **Database Schema**
 
-![Screenshot 2023-10-03 at 8 57 28 AM](https://github.com/Maria-R01/Ikea-Clone/assets/114263285/65b63f16-4714-4ecf-98d3-67bbd1ed40b3)
+![Screenshot 2023-10-03 at 2 26 36 PM](https://github.com/Maria-R01/Not-IKEA/assets/114263285/7f6832a3-152e-4a9b-a7bf-a02e8ab04fea)
 
 ## `users`
 

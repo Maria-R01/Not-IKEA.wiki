@@ -56,3 +56,15 @@
 * `userId` references `users` table
 * `itemId` references `items` table
 
+
+## `images`
+
+| column name   | data type | details               |
+|---------------|-----------|-----------------------|
+| id            | integer   | not null, primary key | 
+| itemId        | integer   | not null, foreign key |
+| url           | string    | not null              |
+| created_at    | datetime  | not null              |
+| updated_at    | datetime  | not null              |
+
+* `itemId` references `items` table
